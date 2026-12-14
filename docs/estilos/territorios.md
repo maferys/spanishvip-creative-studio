@@ -67,3 +67,25 @@ Después de la regla tipográfica (`docs/regla-tipografica.md`). Están en el mi
 Contraste comprobado: todo el texto de lectura pasa 4,5. Los acentos que no pasan 4,5 (fucsia sobre kraft 3,1; teal de G como fondo) se usan solo como fondo o en títulos grandes. El tomate de H se oscureció a #B83A1C (4,77 con mantequilla).
 
 Fuentes: [Ancízar Serif](https://fontsource.org/fonts/ancizar-serif/about) · [Playwrite CO](https://fontsource.org/fonts/playwrite-co/about) · [TypeTogether, Playwrite](https://www.type-together.com/playwrite-instructions).
+
+---
+
+# Ronda 3 · sans serif sobrias, colores de la empresa (I, J, K, L)
+
+Feedback de Mafe sobre A–H: ninguna era lo que busca. Quiere **fuentes sans serif, nada exagerado, y solo los colores de la empresa**.
+
+Paleta oficial usada (fuente: guía de estilo de la web en Figma, archivo `EIiS0Dq2zhKhytdMxhJqSK`, página «Style Guide», y el PNG del logo):
+
+- Logo: teal #6CC1B9, coral #FF7C42
+- Web: turquesa #1DD3B0, turquesa claro #E7FFF5, naranja #FF5913, negro #1E1E1E, White Linen #EEE8DF, Old Lace #F7F4EE, grises #4A525E #696774 #A6A4AF
+- Colores especiales de la web: lila #ECDBF0, verde #93EAD9, amarillo #FFE98F, azul #65DBF0, durazno #F8C69F
+- Fuente de la web: Kumbh Sans
+
+Regla de contraste: sobre turquesa, naranja, teal y coral el texto va siempre en negro #1E1E1E (el blanco no pasa: 1,9 a 3,1).
+
+| | I · Como la web | J · Hecho en Colombia | K · Noche | L · Series de color |
+|---|---|---|---|---|
+| Títulos | Kumbh Sans SemiBold (fuente de la web) | Ancízar Sans ExtraBold | Familjen Grotesk SemiBold | Funnel Display SemiBold |
+| Lectura | Poppins | Poppins | Poppins | Poppins |
+| Detalle | Kumbh Sans Medium | Ancízar Sans Italic | Familjen Grotesk Italic | Funnel Sans |
+| Colores | Old Lace, negro, turquesa, naranja | Blanco, negro, teal y coral del logo | Negro, White Linen; turquesa = correcto, naranja = error | Un color especial de la web por serie; naranja para el CTA |
