@@ -47,3 +47,23 @@ Cada ficha muestra la línea de prueba de Lesson Studio, «¿Qué años? ¡Ñand
 ## Siguiente paso
 
 Mafe elige territorio (o combinación). Con eso se escribe la biblia de estilo, se construyen las plantillas en Figma por serie y se arma el flujo de producción automatizado.
+
+---
+
+# Ronda 2 · tipografía de autor (E, F, G, H)
+
+Después de la regla tipográfica (`docs/regla-tipografica.md`). Están en el mismo tablero de Figma, debajo de la franja «Ronda 2». Cada una tiene un sistema de tres fuentes. Se exploraron las 1.938 familias disponibles en Figma.
+
+| | E · La pizarra de la profe | F · Cartel de barrio | G · Revista de autor | H · Sobremesa |
+|---|---|---|---|---|
+| Display | Ancízar Serif Black Italic | Big Shoulders Display Black | Bodoni Moda (Regular y Black Italic) | Caprasimo |
+| Primaria | Poppins | Poppins | Poppins | Poppins |
+| Secundaria | Playwrite Colombia (manuscrita) | Libre Caslon Text Italic | Zalando Sans Expanded | Shantell Sans |
+| Idea | Español corregido a mano por la profe | Afiche tipográfico de imprenta popular | Página de revista independiente | El español de la mesa, con humor |
+| Colores | Cuaderno #F6F2E8, tinta #1E1B18, bolígrafo rojo #C8341F, tinta azul #1F4E8C, teal #2C7F78 | Kraft #EADFC8, negro #151312, fucsia #E8336D, amarillo #F6C90E, teal #6CC1B9 | Papel #F7F5F0, negro #111111, teal #6CC1B9 (un bloque por pieza), gris #6B665E | Mantequilla #FFE9A8, ciruela #3B1F2B, tomate #B83A1C, guayaba #F4B6A6, teal #6CC1B9 |
+| Historia | Ancízar fue diseñada en Colombia para la Universidad Nacional (César Puertas y Julián Moncada). Playwrite CO sigue el modelo de caligrafía escolar colombiana (TypeTogether). | Tradición gráfica latinoamericana de carteles de baile y verbena | Didona de alto contraste + sans expandida: recurso editorial | Shantell Sans es de la artista Shantell Martin |
+| Riesgo | La manuscrita solo para frases cortas | Intenso, alternar con posts tranquilos; evitar lo folclórico | Puede sentirse frío o de lujo | El más informal para la escuela |
+
+Contraste comprobado: todo el texto de lectura pasa 4,5. Los acentos que no pasan 4,5 (fucsia sobre kraft 3,1; teal de G como fondo) se usan solo como fondo o en títulos grandes. El tomate de H se oscureció a #B83A1C (4,77 con mantequilla).
+
+Fuentes: [Ancízar Serif](https://fontsource.org/fonts/ancizar-serif/about) · [Playwrite CO](https://fontsource.org/fonts/playwrite-co/about) · [TypeTogether, Playwrite](https://www.type-together.com/playwrite-instructions).
